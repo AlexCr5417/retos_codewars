@@ -109,4 +109,7 @@ Por que me decante por este otro proceso? Para no tener que hacer dos recorridos
 el texto, y por eso lo hago todo en un mismo bucle.
 Pero asiendo el analisís posterior quizás esa era una idea más comoda y en la cual la maquina
 tendría que resolver menos instrucciones (las de activar o desactivar shift).
+-Para convertir una letra mayuscula a minuscula estoy usando el método de ver el código ascci y 
+luego pasarlo a su variante en ascci de minus, pero lo que debo de comenzar a hacer es usar el 
+método regex para ese tipo de conversion. (retroalimentacion: aprender a usar regex)
 */
