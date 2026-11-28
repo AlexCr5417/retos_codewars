@@ -1,8 +1,10 @@
 //link: https://www.codewars.com/kata/5a5032f4fd56cb958e00007a
 /* 
 inicio: 2026-11-27 08:49:40
-fin: 
+fin: 2026-11-27 09:19:40
+duracion: 00:30:00
 */
+
 const map = {
   a: [0, 0],
   b: [0, 1],
@@ -45,7 +47,7 @@ const map = {
   _: [4, 6],
   "/": [4, 7],
 };
-"hello"
+("hello");
 function tv_remote(word) {
   let res = 0;
   let p_inicial = [0, 0];
@@ -60,4 +62,4 @@ function tv_remote(word) {
   }
   return res;
 }
-console.log(tv_remote("codewars"))
+console.log(tv_remote("codewars"));
